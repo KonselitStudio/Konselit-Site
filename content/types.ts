@@ -30,13 +30,11 @@ export type SiteContent = {
     primaryButton: NavItem;
     secondaryButton: NavItem;
     visual: {
-      cards: string[];
       eyebrow: string;
       title: string;
-      year: string;
-      rows: Array<{
-        title: string;
-        description: string;
+      apps: Array<{
+        name: string;
+        logoSrc: string;
       }>;
       stats: Array<{
         value: string;
@@ -66,9 +64,32 @@ export type SiteContent = {
     tone: ProjectTone;
     layout?: ProjectLayout;
     logoSrc?: string;
+    featureSrc?: string;
+    downloads?: string;
     playStoreUrl?: string;
     appStoreUrl?: string;
   }>;
+  moreApps: {
+    title: string;
+    items: Array<{
+      title: string;
+      note: string;
+      logoSrc?: string;
+    }>;
+  };
+  engineering: {
+    label: string;
+    title: string;
+    description: string;
+    items: Array<{
+      title: string;
+      category: string;
+      description: string;
+      logoSrc?: string;
+      href?: string;
+      linkLabel?: string;
+    }>;
+  };
   process: {
     label: string;
     title: string;

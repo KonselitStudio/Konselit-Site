@@ -7,9 +7,9 @@ export const enContent: SiteContent = {
   header: {
     nav: [
       { label: "Home", href: "#anasayfa" },
+      { label: "Apps", href: "#projeler" },
       { label: "About", href: "#hakkimizda" },
-      { label: "Projects", href: "#projeler" },
-      { label: "Approach", href: "#yaklasim" },
+      { label: "Engineering", href: "#muhendislik" },
       { label: "Contact", href: "#iletisim" },
     ],
     menuLabel: "Open or close menu",
@@ -22,23 +22,27 @@ export const enContent: SiteContent = {
     darkLabel: "Switch to dark theme",
   },
   hero: {
-    eyebrow: "Konselit",
-    title: "We build strong digital products.",
-    description: "We create modern digital experiences with a focus on design, software, and product thinking.",
-    primaryButton: { label: "Projects", href: "#projeler" },
+    eyebrow: "Konselit Studio",
+    title: "We build mobile apps for gamers.",
+    description:
+      "Our apps, including VI Base, V Base, FF Base and MCMods, are on Google Play and the App Store. We also build Revit and BIM tools for engineers.",
+    primaryButton: { label: "Apps", href: "#projeler" },
     secondaryButton: { label: "Contact", href: "#iletisim" },
     visual: {
-      cards: ["Product", "Design", "Code"],
-      eyebrow: "Launch Ready",
-      title: "Konselit system",
-      year: "2026",
-      rows: [
-        { title: "Strategy", description: "Clear scope and product direction" },
-        { title: "Interface", description: "Premium and fast experience" },
-        { title: "Development", description: "A launch-ready technical base" },
+      eyebrow: "On the stores",
+      title: "Konselit apps",
+      apps: [
+        { name: "VI Base", logoSrc: "/assets/apps/vibase-logo.webp" },
+        { name: "V Base", logoSrc: "/assets/apps/vbase-logo.webp" },
+        { name: "FF Base", logoSrc: "/assets/apps/ffbase-logo.webp" },
+        { name: "MCMods", logoSrc: "/assets/apps/mcmods-logo.webp" },
+        { name: "Fliparrow", logoSrc: "/assets/apps/fliparrow-logo.webp" },
+        { name: "V Vehicles 2", logoSrc: "/assets/apps/vv2-logo.webp" },
+        { name: "Game Advisor", logoSrc: "/assets/apps/game-advisor-logo.webp" },
+        { name: "V Vehicles", logoSrc: "/assets/project-logos/vvehicles.svg" },
       ],
       stats: [
-        { value: "8", label: "featured projects" },
+        { value: "8", label: "apps on the stores" },
         { value: "1M+", label: "users reached", accent: true },
       ],
     },
@@ -47,8 +51,8 @@ export const enContent: SiteContent = {
     label: "About",
     title: "What does Konselit do?",
     paragraphs: [
-      "Konselit brings design, software, and product thinking together to create modern digital experiences. We work on mobile apps, creative software projects, and product-focused interfaces.",
-      "In every project, we aim to build something simple, strong, and long-lasting. For us, a good product is not only about looking refined; it also needs to work reliably.",
+      "Konselit Studio is an independent studio building guide, database and puzzle apps for gamers. We take our apps end to end ourselves, from design and multilingual content to store launch and analytics.",
+      "Thanks to one founder's background in civil engineering, we bring the same product discipline to engineering tools for Revit and Navisworks.",
     ],
     features: [
       {
@@ -57,9 +61,9 @@ export const enContent: SiteContent = {
           "We treat every project as a real product, not just a technical task. Usability, sustainability, and cohesion matter to us.",
       },
       {
-        title: "Design Sensibility",
+        title: "Store-Ready",
         description:
-          "We see visual quality as part of the experience, not just decoration. Our goal is to create clean, clear, and confident interfaces.",
+          "Store graphics, multilingual listings, privacy pages and release tracking are part of the job. Our apps are localized into up to six languages.",
       },
       {
         title: "Fast and Flexible Development",
@@ -69,104 +73,161 @@ export const enContent: SiteContent = {
     ],
   },
   projectsSection: {
-    label: "Projects",
-    title: "Products across different fields, built with the same quality bar.",
-    description:
-      "From mobile apps to BIM and engineering tools, we combine product thinking, design quality, and technical depth.",
+    label: "Apps",
+    title: "Our apps on the stores.",
+    description: "From game guides to puzzle games: all on Google Play, some on the App Store too.",
   },
   projects: [
     {
-      title: "V Vehicles",
-      category: "Mobile App",
+      title: "VI Base",
+      category: "Game Guide",
       description:
-        "V Vehicles is a mobile app built to explore, review, and keep track of vehicles in the GTA universe. Reaching 1M+ downloads and a large user base over time, it became one of our most recognized projects.",
+        "Map, vehicle, character and news guide for the next open-world game. Multilingual, ad-free, with notifications.",
       tone: "gold",
-      layout: "large",
-      logoSrc: "/assets/project-logos/vvehicles.svg",
-      playStoreUrl: "https://play.google.com/store/apps/details?id=com.siorre.gta",
-      appStoreUrl: "https://apps.apple.com/us/app/v-vehicles/id6737740399",
+      logoSrc: "/assets/apps/vibase-logo.webp",
+      featureSrc: "/assets/apps/vibase-feature.webp",
+      downloads: "10K+",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vibase",
+      appStoreUrl: "https://apps.apple.com/us/app/vi-base/id6793246050",
+    },
+    {
+      title: "V Base",
+      category: "Game Guide",
+      description:
+        "A complete companion with about 640 vehicles, a garage tracker, missions and cheat codes. In six languages.",
+      tone: "gold",
+      logoSrc: "/assets/apps/vbase-logo.webp",
+      featureSrc: "/assets/apps/vbase-feature.webp",
+      downloads: "5K+",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vbase",
+    },
+    {
+      title: "FF Base",
+      category: "Game Guide",
+      description:
+        "Character, pet and weapon database, combo builder and a live events feed. Works offline too.",
+      tone: "warm",
+      logoSrc: "/assets/apps/ffbase-logo.webp",
+      featureSrc: "/assets/apps/ffbase-feature.webp",
+      downloads: "1K+",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.ffbase",
+      appStoreUrl: "https://apps.apple.com/us/app/ff-base-guide-for-free-fire/id6802702722",
+    },
+    {
+      title: "MCMods",
+      category: "Mod Catalog",
+      description: "A free, ad-free catalog of more than 75,000 mods and add-ons for Pocket Edition.",
+      tone: "technical",
+      logoSrc: "/assets/apps/mcmods-logo.webp",
+      featureSrc: "/assets/apps/mcmods-feature.webp",
+      downloads: "1K+",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.mcmods",
+    },
+    {
+      title: "Fliparrow",
+      category: "Puzzle Game",
+      description: "An original puzzle game where arrows flip when another arrow passes by. Our first released game.",
+      tone: "red",
+      logoSrc: "/assets/apps/fliparrow-logo.webp",
+      featureSrc: "/assets/apps/fliparrow-feature.webp",
+      downloads: "New",
+      playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.fliparrow",
     },
     {
       title: "V Vehicles 2",
-      category: "Mobile App",
+      category: "Garage Tracker",
       description:
-        "A next-generation V Vehicles experience shaped around the V Garage update and support for 119 garages. This version helps users manage their vehicle collections in a more organized, comprehensive, and personal way.",
+        "The next-generation V Vehicles experience, built around the V Garage update and 119 garages, to manage a vehicle collection offline.",
       tone: "sand",
-      layout: "small",
-      logoSrc: "/assets/project-logos/vvehicles2.svg",
+      logoSrc: "/assets/apps/vv2-logo.webp",
+      featureSrc: "/assets/apps/vv2-feature.webp",
+      downloads: "1K+",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.siorre.gta2",
     },
     {
+      title: "V Vehicles",
+      category: "Vehicle Catalog",
+      description: "The first app in the series. Reaching 1M+ downloads over time, it became one of our best-known projects.",
+      tone: "gold",
+      logoSrc: "/assets/project-logos/vvehicles.svg",
+      downloads: "1M+",
+      appStoreUrl: "https://apps.apple.com/us/app/v-vehicles/id6737740399",
+    },
+    {
       title: "Game Advisor",
-      category: "Mobile App",
-      description:
-        "Game Advisor is a mobile experience designed to make the gaming world more organized, accessible, and enjoyable. It brings game discovery, content tracking, and a clean interface together in a more focused space.",
-      tone: "red",
-      layout: "small",
-      logoSrc: "/assets/project-logos/game-advisor.svg",
+      category: "Game Discovery",
+      description: "A mobile app that brings game discovery, a library and news together in a clean interface.",
+      tone: "sand",
+      logoSrc: "/assets/apps/game-advisor-logo.webp",
+      downloads: "100+",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.siorre.gameadvisor",
     },
-    {
-      title: "MCP–Revit",
-      category: "BIM / AI / Software Tool",
-      description:
-        "MCP–Revit is an advanced system of more than 80,000 lines of code, designed to create a controlled, auditable, and powerful bridge between natural language and Revit. It brings BIM, automation, and AI into one technically deep structure.",
-      tone: "technical",
-      layout: "large",
-    },
-    {
-      title: "Wally AI",
-      category: "Mobile App",
-      description:
-        "Wally AI offers a modern mobile experience that brings curated wallpapers and thousands of visual options together. Built around variety, visual quality, and personal expression, it helps screens feel stronger and more distinctive.",
-      tone: "sand",
-      layout: "standard",
-      logoSrc: "/assets/project-logos/wally-ai.svg",
-    },
-    {
-      title: "YTÜ Beton Kano Website",
-      category: "Website",
-      description:
-        "A modern and manageable website built for the YTÜ Concrete Canoe team. It presents the team identity, projects, and updates through a stronger digital structure.",
-      tone: "warm",
-      layout: "standard",
-    },
-    {
-      title: "BlackRed Elevations",
-      category: "Mobile App",
-      description:
-        "A specialized mobile app for making profile and elevation workflows in road and railway engineering more practical. It combines technical accuracy with ease of use to support a more efficient engineering drawing process.",
-      tone: "red",
-      layout: "standard",
-      logoSrc: "/assets/project-logos/blackred-elevations.svg",
-    },
-    {
-      title: "AutoCAD C# Plugin",
-      category: "Plugin / Engineering Software",
-      description:
-        "An AutoCAD-based C# plugin that can generate mass diagrams, cross sections, and similar technical drawings from user inputs. It was built to speed up repetitive engineering tasks, reduce errors, and improve production workflows.",
-      tone: "technical",
-      layout: "standard",
-    },
-    {
-      title: "LoL Champion Tracker",
-      category: "Mobile App",
-      description:
-        "A mobile app built to make champion tracking more organized and accessible for League of Legends players. It presents game data in a simple structure and aims to give users a more practical tracking experience.",
-      tone: "warm",
-      layout: "standard",
-      logoSrc: "/assets/project-logos/lol-champion-tracker.svg",
-    },
-    {
-      title: "PUBG Stats App",
-      category: "Mobile App",
-      description:
-        "A mobile app designed to help PUBG players follow their latest stats faster and more clearly. It brings performance data together through a clean interface for a more focused user experience.",
-      tone: "technical",
-      layout: "standard",
-      logoSrc: "/assets/project-logos/pubg-stats-app.svg",
-    },
   ],
+  moreApps: {
+    title: "Coming up and earlier apps",
+    items: [
+      { title: "Rotate Rings Pop", note: "Coming soon", logoSrc: "/assets/apps/rotate-rings-logo.webp" },
+      { title: "Blokova", note: "In development", logoSrc: "/assets/apps/blokova-logo.webp" },
+      { title: "Wally AI", note: "Wallpapers", logoSrc: "/assets/project-logos/wally-ai.svg" },
+      { title: "LoL Champion Tracker", note: "Champion tracking", logoSrc: "/assets/project-logos/lol-champion-tracker.svg" },
+      { title: "PUBG Stats App", note: "Stats tracking", logoSrc: "/assets/project-logos/pubg-stats-app.svg" },
+    ],
+  },
+  engineering: {
+    label: "Engineering",
+    title: "We also build tools for civil engineering.",
+    description:
+      "Add-ins for Revit, Navisworks and AutoCAD that speed up repetitive work such as quantity takeoff, formwork and 4D planning.",
+    items: [
+      {
+        title: "BIMQuantityGrid",
+        category: "Revit add-in",
+        description:
+          "Quantity takeoff, materials, room finishes and BOQ inside Revit, with live quantities as the model changes and Excel export.",
+        logoSrc: "/assets/apps/bimquantitygrid-logo.webp",
+        href: "https://github.com/KonselitStudio/BIMQuantityGrid-Docs",
+        linkLabel: "Documentation",
+      },
+      {
+        title: "Navisworks 4D AutoMapper",
+        category: "Navisworks add-in",
+        description: "Maps Primavera / TimeLiner tasks to model elements and builds level-based 4D simulations.",
+        logoSrc: "/assets/apps/4d-automapper-logo.webp",
+      },
+      {
+        title: "Formwork Grid",
+        category: "Revit add-in · coming soon",
+        description: "A free add-in that measures the formwork area of cast-in-place concrete by level, element and type.",
+      },
+      {
+        title: "MCP–Revit",
+        category: "BIM / AI",
+        description:
+          "An auditable bridge between natural language and a live Revit model. Presented as a paper at IPCMC 2026.",
+      },
+      {
+        title: "MCP–AutoCAD",
+        category: "CAD / AI",
+        description: "Reads live AutoCAD plans and extracts walls, openings and rooms without changing the drawing.",
+      },
+      {
+        title: "AutoCAD C# Plugin",
+        category: "AutoCAD add-in",
+        description: "Generates mass diagrams, cross sections and similar technical drawings from user inputs.",
+      },
+      {
+        title: "BlackRed Elevations",
+        category: "Mobile app",
+        description: "Makes profile and elevation work in road and railway projects more practical.",
+        logoSrc: "/assets/project-logos/blackred-elevations.svg",
+      },
+      {
+        title: "YTÜ Concrete Canoe Website",
+        category: "Website",
+        description: "A manageable website for the YTÜ Concrete Canoe team.",
+      },
+    ],
+  },
   process: {
     label: "Approach",
     title: "How do we work?",
@@ -219,7 +280,7 @@ export const enContent: SiteContent = {
   },
   footer: {
     brand: "Konselit",
-    description: "Modern digital experiences across design, software, and product thinking.",
+    description: "Mobile apps for gamers, BIM tools for engineers.",
     copyright: "© 2026 Konselit Studio. All rights reserved.",
   },
 };

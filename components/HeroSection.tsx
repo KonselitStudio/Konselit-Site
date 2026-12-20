@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useLanguage } from "@/components/LanguageProvider";
 
 export function HeroSection() {
@@ -45,40 +46,31 @@ export function HeroSection() {
             <div className="absolute bottom-0 left-0 h-64 w-64 rounded-full bg-[var(--soft-glow)] blur-3xl" />
 
             <div className="relative flex h-full flex-col justify-between gap-8">
-              <div className="grid grid-cols-3 gap-3">
-                {hero.visual.cards.map((item) => (
-                  <div key={item} className="rounded-2xl border border-border bg-[var(--visual-panel-soft)] p-4 backdrop-blur">
-                    <div className="mb-8 h-1.5 w-10 rounded-full bg-accent" />
-                    <p className="text-sm font-bold text-foreground">{item}</p>
-                  </div>
-                ))}
+              <div className="flex items-center justify-between gap-4">
+                <div>
+                  <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">{hero.visual.eyebrow}</p>
+                  <h2 className="mt-2 text-3xl font-black text-foreground">{hero.visual.title}</h2>
+                </div>
+                <div className="hidden shrink-0 gap-2 whitespace-nowrap text-xs font-black text-accent-fg sm:flex">
+                  <span className="rounded-full bg-accent px-3 py-1">Google Play</span>
+                  <span className="rounded-full bg-accent px-3 py-1">App Store</span>
+                </div>
               </div>
 
-              <div className="rounded-[1.5rem] border border-border bg-[var(--visual-panel)] p-6 backdrop-blur-md">
-                <div className="mb-6 flex items-center justify-between gap-4">
-                  <div>
-                    <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">{hero.visual.eyebrow}</p>
-                    <h2 className="mt-2 text-3xl font-black text-foreground">{hero.visual.title}</h2>
+              <div className="grid grid-cols-4 gap-3 sm:gap-4">
+                {hero.visual.apps.map((app, index) => (
+                  <div key={app.name} className="fade-up text-center" style={{ animationDelay: `${200 + index * 70}ms` }}>
+                    <Image
+                      src={app.logoSrc}
+                      alt={app.name}
+                      width={128}
+                      height={128}
+                      priority
+                      className="aspect-square w-full rounded-[22%] border border-border object-cover shadow-card"
+                    />
+                    <p className="mt-2 truncate text-xs font-semibold text-muted sm:text-sm">{app.name}</p>
                   </div>
-                  <span className="rounded-full bg-accent px-3 py-1 text-xs font-black text-accent-fg">
-                    {hero.visual.year}
-                  </span>
-                </div>
-
-                <div className="space-y-3">
-                  {hero.visual.rows.map((item) => (
-                    <div
-                      key={item.title}
-                      className="flex items-center justify-between gap-5 rounded-2xl border border-border bg-surface px-4 py-3"
-                    >
-                      <div>
-                        <p className="font-bold text-foreground">{item.title}</p>
-                        <p className="text-sm text-muted">{item.description}</p>
-                      </div>
-                      <span className="size-2.5 rounded-full bg-accent shadow-glow" />
-                    </div>
-                  ))}
-                </div>
+                ))}
               </div>
 
               <div className="grid grid-cols-2 gap-3">

@@ -3,9 +3,9 @@ import { brandLogoSrc } from "@/lib/assets";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Konselit | Dijital Ürün ve Yazılım Stüdyosu",
+  title: "Konselit Studio | Mobil Uygulama Stüdyosu",
   description:
-    "Konselit, fikirden yayına kadar modern dijital ürünler tasarlayan ve geliştiren yaratıcı bir stüdyodur.",
+    "Konselit Studio; VI Base, V Base, FF Base, MCMods ve Fliparrow gibi mobil uygulamaları geliştiren bağımsız bir stüdyodur. Mühendisler için Revit ve BIM araçları da üretir.",
   icons: {
     icon: brandLogoSrc,
     shortcut: brandLogoSrc,

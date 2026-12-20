@@ -15,7 +15,17 @@ export function EngineeringSection() {
             <p className="section-label">{engineering.label}</p>
             <h2 className="mt-4 text-3xl font-black leading-tight text-foreground sm:text-4xl">{engineering.title}</h2>
           </div>
-          <p className="max-w-xl text-base leading-7 text-muted">{engineering.description}</p>
+          <div className="max-w-xl">
+            <p className="text-base leading-7 text-muted">{engineering.description}</p>
+            <a
+              href={engineering.storeLink.href}
+              target="_blank"
+              rel="noreferrer"
+              className="mt-4 inline-flex h-11 items-center justify-center rounded-full border border-border-strong bg-accent-soft px-5 text-xs font-black uppercase tracking-[0.12em] text-accent transition hover:-translate-y-0.5"
+            >
+              {engineering.storeLink.label} →
+            </a>
+          </div>
         </div>
 
         <div className="grid gap-px overflow-hidden rounded-[1.25rem] border border-border bg-border sm:grid-cols-2 lg:grid-cols-4">
@@ -41,15 +51,20 @@ export function EngineeringSection() {
                 </div>
               </div>
               <p className="mt-3 flex-1 text-sm leading-6 text-muted">{item.description}</p>
-              {item.href ? (
-                <a
-                  href={item.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="mt-4 text-sm font-bold text-accent transition hover:text-accent-strong"
-                >
-                  {item.linkLabel} →
-                </a>
+              {item.links?.length ? (
+                <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1">
+                  {item.links.map((link) => (
+                    <a
+                      key={link.href}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-sm font-bold text-accent transition hover:text-accent-strong"
+                    >
+                      {link.label} →
+                    </a>
+                  ))}
+                </div>
               ) : null}
             </article>
           ))}

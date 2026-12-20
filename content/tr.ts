@@ -102,6 +102,7 @@ export const trContent: SiteContent = {
       logoSrc: "/assets/apps/vbase-logo.webp",
       featureSrc: "/assets/apps/vbase-feature.webp",
       downloads: "5K+",
+      privacyUrl: "https://github.com/KonselitStudio/v-base-privacy-policy",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vbase",
     },
     {
@@ -186,6 +187,7 @@ export const trContent: SiteContent = {
     title: "İnşaat mühendisliği için de araç geliştiriyoruz.",
     description:
       "Revit, Navisworks ve AutoCAD içinde çalışan eklentiler; metraj, kalıp ve 4D planlama gibi tekrar eden işleri hızlandırır.",
+    storeLink: { label: "Autodesk App Store'daki eklentilerimiz", href: "https://marketplace.autodesk.com/publisher-profile?id=U3X5TQW7GU6V2SFV" },
     items: [
       {
         title: "BIMQuantityGrid",
@@ -193,16 +195,20 @@ export const trContent: SiteContent = {
         description:
           "Revit içinde metraj, malzeme, oda kaplamaları ve BOQ; model değiştikçe canlı miktarlar ve Excel çıktısı.",
         logoSrc: "/assets/apps/bimquantitygrid-logo.webp",
-        href: "https://github.com/KonselitStudio/BIMQuantityGrid-Docs",
-        linkLabel: "Dokümantasyon",
+        links: [
+          { label: "Autodesk App Store", href: "https://marketplace.autodesk.com/apps/514338d0-6c62-4209-a606-a36373541260" },
+          { label: "Dokümantasyon", href: "https://github.com/KonselitStudio/BIMQuantityGrid-Docs" },
+        ],
       },
       {
         title: "Navisworks 4D AutoMapper",
         category: "Navisworks eklentisi",
         description: "Primavera / TimeLiner görevlerini model elemanlarına eşleyip kat bazlı 4D simülasyon kurar.",
         logoSrc: "/assets/apps/4d-automapper-logo.webp",
-        href: "https://konselitstudio.github.io/4d-automapper-privacy/",
-        linkLabel: "Gizlilik",
+        links: [
+          { label: "Autodesk App Store", href: "https://marketplace.autodesk.com/apps/0e5c2338-55f5-4e36-9149-6cde39d24f6a" },
+          { label: "Gizlilik", href: "https://konselitstudio.github.io/4d-automapper-privacy/" },
+        ],
       },
       {
         title: "Formwork Grid",
@@ -275,8 +281,8 @@ export const trContent: SiteContent = {
     label: "Kurucular",
     title: "Kurucular",
     people: [
-      { name: "Ahmet Said Acer", role: "Co-Founder · İnşaat Mühendisi" },
-      { name: "Ahmet Enes Gümüş", role: "Co-Founder · Bilgisayar Mühendisi" },
+      { name: "Ahmet Said Acer", role: "Co-Founder · İnşaat Mühendisi", linkedinUrl: "https://www.linkedin.com/in/ahmet-said-acer-610659229" },
+      { name: "Ahmet Enes Gümüş", role: "Co-Founder · Bilgisayar Mühendisi", linkedinUrl: "https://www.linkedin.com/in/ahmet-enes-g%C3%BCm%C3%BC%C5%9F-a34045379" },
     ],
   },
   contact: {
@@ -285,9 +291,10 @@ export const trContent: SiteContent = {
     description:
       "Üzerinde çalıştığınız bir fikir, geliştirmek istediğiniz bir ürün ya da birlikte şekillendirebileceğimiz bir proje varsa bize ulaşabilirsiniz.",
     links: [
-      { label: "Mail", href: "mailto:hello@konselit.com" },
+      { label: "konselit@gmail.com", href: "mailto:konselit@gmail.com" },
       { label: "Google Play", href: "https://play.google.com/store/apps/dev?id=7127955770522139712" },
       { label: "App Store", href: "https://apps.apple.com/us/developer/ahmet-enes-gumus/id1777687976" },
+      { label: "Autodesk", href: "https://marketplace.autodesk.com/publisher-profile?id=U3X5TQW7GU6V2SFV" },
       { label: "GitHub", href: "https://github.com/KonselitStudio" },
     ],
   },

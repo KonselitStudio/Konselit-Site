@@ -128,6 +128,7 @@ function AppCard({ project, wide, privacyLabel }: { project: Project; wide: bool
                 href={link.href}
                 target="_blank"
                 rel="noreferrer"
+                lang="en"
                 className={`inline-flex h-11 items-center justify-center rounded-full px-5 text-xs font-black uppercase tracking-[0.12em] transition duration-300 hover:-translate-y-0.5 ${
                   index === 0
                     ? "bg-accent text-accent-fg shadow-glow hover:bg-accent-strong"

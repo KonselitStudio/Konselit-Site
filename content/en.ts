@@ -101,6 +101,7 @@ export const enContent: SiteContent = {
       logoSrc: "/assets/apps/vbase-logo.webp",
       featureSrc: "/assets/apps/vbase-feature.webp",
       downloads: "5K+",
+      privacyUrl: "https://github.com/KonselitStudio/v-base-privacy-policy",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vbase",
     },
     {
@@ -183,6 +184,7 @@ export const enContent: SiteContent = {
     title: "We also build tools for civil engineering.",
     description:
       "Add-ins for Revit, Navisworks and AutoCAD that speed up repetitive work such as quantity takeoff, formwork and 4D planning.",
+    storeLink: { label: "Our add-ins on the Autodesk App Store", href: "https://marketplace.autodesk.com/publisher-profile?id=U3X5TQW7GU6V2SFV" },
     items: [
       {
         title: "BIMQuantityGrid",
@@ -190,16 +192,20 @@ export const enContent: SiteContent = {
         description:
           "Quantity takeoff, materials, room finishes and BOQ inside Revit, with live quantities as the model changes and Excel export.",
         logoSrc: "/assets/apps/bimquantitygrid-logo.webp",
-        href: "https://github.com/KonselitStudio/BIMQuantityGrid-Docs",
-        linkLabel: "Documentation",
+        links: [
+          { label: "Autodesk App Store", href: "https://marketplace.autodesk.com/apps/514338d0-6c62-4209-a606-a36373541260" },
+          { label: "Documentation", href: "https://github.com/KonselitStudio/BIMQuantityGrid-Docs" },
+        ],
       },
       {
         title: "Navisworks 4D AutoMapper",
         category: "Navisworks add-in",
         description: "Maps Primavera / TimeLiner tasks to model elements and builds level-based 4D simulations.",
         logoSrc: "/assets/apps/4d-automapper-logo.webp",
-        href: "https://konselitstudio.github.io/4d-automapper-privacy/",
-        linkLabel: "Privacy",
+        links: [
+          { label: "Autodesk App Store", href: "https://marketplace.autodesk.com/apps/0e5c2338-55f5-4e36-9149-6cde39d24f6a" },
+          { label: "Privacy", href: "https://konselitstudio.github.io/4d-automapper-privacy/" },
+        ],
       },
       {
         title: "Formwork Grid",
@@ -272,8 +278,8 @@ export const enContent: SiteContent = {
     label: "Founders",
     title: "Founders",
     people: [
-      { name: "Ahmet Said Acer", role: "Co-Founder · Civil Engineer" },
-      { name: "Ahmet Enes Gümüş", role: "Co-Founder · Computer Engineer" },
+      { name: "Ahmet Said Acer", role: "Co-Founder · Civil Engineer", linkedinUrl: "https://www.linkedin.com/in/ahmet-said-acer-610659229" },
+      { name: "Ahmet Enes Gümüş", role: "Co-Founder · Computer Engineer", linkedinUrl: "https://www.linkedin.com/in/ahmet-enes-g%C3%BCm%C3%BC%C5%9F-a34045379" },
     ],
   },
   contact: {
@@ -282,9 +288,10 @@ export const enContent: SiteContent = {
     description:
       "If you have an idea, a product you want to develop, or a project we can shape together, you can reach out to us.",
     links: [
-      { label: "Mail", href: "mailto:hello@konselit.com" },
+      { label: "konselit@gmail.com", href: "mailto:konselit@gmail.com" },
       { label: "Google Play", href: "https://play.google.com/store/apps/dev?id=7127955770522139712" },
       { label: "App Store", href: "https://apps.apple.com/us/developer/ahmet-enes-gumus/id1777687976" },
+      { label: "Autodesk", href: "https://marketplace.autodesk.com/publisher-profile?id=U3X5TQW7GU6V2SFV" },
       { label: "GitHub", href: "https://github.com/KonselitStudio" },
     ],
   },

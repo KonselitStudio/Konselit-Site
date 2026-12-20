@@ -32,6 +32,17 @@ export function FoundersSection() {
               </div>
               <h3 className="text-3xl font-black text-foreground">{person.name}</h3>
               <p className="mt-3 text-base font-semibold text-muted">{person.role}</p>
+              {person.linkedinUrl ? (
+                <a
+                  href={person.linkedinUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  lang="en"
+                  className="mt-6 inline-flex h-11 items-center justify-center rounded-full border border-border bg-surface px-5 text-xs font-black uppercase tracking-[0.12em] text-foreground transition hover:-translate-y-0.5 hover:border-border-strong hover:text-accent"
+                >
+                  LinkedIn
+                </a>
+              ) : null}
             </article>
           ))}
         </div>

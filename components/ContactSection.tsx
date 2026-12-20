@@ -25,9 +25,14 @@ export function ContactSection() {
                 <a
                   key={link.label}
                   href={link.href}
-                  className={`inline-flex h-14 items-center justify-center rounded-full px-6 text-sm font-black uppercase tracking-[0.14em] transition duration-300 hover:-translate-y-0.5 ${
+                  lang="en"
+                  className={`inline-flex h-14 items-center justify-center rounded-full px-6 text-sm font-black transition duration-300 hover:-translate-y-0.5 ${
                     index === 0
-                      ? "bg-accent text-accent-fg shadow-glow hover:bg-accent-strong"
+                      ? "bg-accent text-base text-accent-fg shadow-glow hover:bg-accent-strong"
+                      : "uppercase tracking-[0.14em]"
+                  } ${
+                    index === 0
+                      ? ""
                       : "border border-border bg-surface text-foreground hover:border-border-strong hover:text-accent"
                   }`}
                 >

@@ -88,9 +88,9 @@ export type SiteContent = {
       category: string;
       description: string;
       logoSrc?: string;
-      href?: string;
-      linkLabel?: string;
+      links?: NavItem[];
     }>;
+    storeLink: NavItem;
   };
   process: {
     label: string;
@@ -108,6 +108,7 @@ export type SiteContent = {
     people: Array<{
       name: string;
       role: string;
+      linkedinUrl?: string;
     }>;
   };
   contact: {

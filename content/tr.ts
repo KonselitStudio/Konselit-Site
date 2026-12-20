@@ -77,6 +77,7 @@ export const trContent: SiteContent = {
     title: "Mağazada yayındaki uygulamalarımız.",
     description:
       "Oyun rehberlerinden bulmaca oyunlarına; hepsi Google Play'de, bir kısmı App Store'da da var.",
+    privacyLabel: "Gizlilik",
   },
   projects: [
     {
@@ -88,6 +89,7 @@ export const trContent: SiteContent = {
       logoSrc: "/assets/apps/vibase-logo.webp",
       featureSrc: "/assets/apps/vibase-feature.webp",
       downloads: "10K+",
+      privacyUrl: "https://konselitstudio.github.io/VI-BASE-Privacy-Policy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vibase",
       appStoreUrl: "https://apps.apple.com/us/app/vi-base/id6793246050",
     },
@@ -111,6 +113,7 @@ export const trContent: SiteContent = {
       logoSrc: "/assets/apps/ffbase-logo.webp",
       featureSrc: "/assets/apps/ffbase-feature.webp",
       downloads: "1K+",
+      privacyUrl: "https://konselitstudio.github.io/ff-base-legal/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.ffbase",
       appStoreUrl: "https://apps.apple.com/us/app/ff-base-guide-for-free-fire/id6802702722",
     },
@@ -122,6 +125,7 @@ export const trContent: SiteContent = {
       logoSrc: "/assets/apps/mcmods-logo.webp",
       featureSrc: "/assets/apps/mcmods-feature.webp",
       downloads: "1K+",
+      privacyUrl: "https://konselitstudio.github.io/mcmods-privacy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.mcmods",
     },
     {
@@ -133,6 +137,7 @@ export const trContent: SiteContent = {
       logoSrc: "/assets/apps/fliparrow-logo.webp",
       featureSrc: "/assets/apps/fliparrow-feature.webp",
       downloads: "Yeni",
+      privacyUrl: "https://konselitstudio.github.io/fliparrow-privacy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.fliparrow",
     },
     {
@@ -196,10 +201,13 @@ export const trContent: SiteContent = {
         category: "Navisworks eklentisi",
         description: "Primavera / TimeLiner görevlerini model elemanlarına eşleyip kat bazlı 4D simülasyon kurar.",
         logoSrc: "/assets/apps/4d-automapper-logo.webp",
+        href: "https://konselitstudio.github.io/4d-automapper-privacy/",
+        linkLabel: "Gizlilik",
       },
       {
         title: "Formwork Grid",
         category: "Revit eklentisi · yakında",
+        logoSrc: "/assets/apps/formworkgrid-logo.png",
         description: "Yerinde dökme betonun kalıp alanını kat, eleman ve tipe göre ölçen ücretsiz eklenti.",
       },
       {
@@ -278,6 +286,8 @@ export const trContent: SiteContent = {
       "Üzerinde çalıştığınız bir fikir, geliştirmek istediğiniz bir ürün ya da birlikte şekillendirebileceğimiz bir proje varsa bize ulaşabilirsiniz.",
     links: [
       { label: "Mail", href: "mailto:hello@konselit.com" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/dev?id=7127955770522139712" },
+      { label: "App Store", href: "https://apps.apple.com/us/developer/ahmet-enes-gumus/id1777687976" },
       { label: "GitHub", href: "https://github.com/KonselitStudio" },
     ],
   },

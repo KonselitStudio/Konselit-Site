@@ -26,7 +26,7 @@ export function ProjectsSection() {
 
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {projects.map((project, index) => (
-            <AppCard key={project.title} project={project} wide={index === 0} />
+            <AppCard key={project.title} project={project} wide={index === 0} privacyLabel={content.projectsSection.privacyLabel} />
           ))}
         </div>
 
@@ -60,7 +60,7 @@ export function ProjectsSection() {
   );
 }
 
-function AppCard({ project, wide }: { project: Project; wide: boolean }) {
+function AppCard({ project, wide, privacyLabel }: { project: Project; wide: boolean; privacyLabel: string }) {
   const storeLinks = [
     project.playStoreUrl ? { label: "Google Play", href: project.playStoreUrl } : null,
     project.appStoreUrl ? { label: "App Store", href: project.appStoreUrl } : null,
@@ -137,6 +137,16 @@ function AppCard({ project, wide }: { project: Project; wide: boolean }) {
                 {link.label}
               </a>
             ))}
+            {project.privacyUrl ? (
+              <a
+                href={project.privacyUrl}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-11 items-center px-2 text-xs font-bold text-muted transition hover:text-accent"
+              >
+                {privacyLabel}
+              </a>
+            ) : null}
           </div>
         ) : null}
       </div>

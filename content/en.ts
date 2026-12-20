@@ -76,6 +76,7 @@ export const enContent: SiteContent = {
     label: "Apps",
     title: "Our apps on the stores.",
     description: "From game guides to puzzle games: all on Google Play, some on the App Store too.",
+    privacyLabel: "Privacy",
   },
   projects: [
     {
@@ -87,6 +88,7 @@ export const enContent: SiteContent = {
       logoSrc: "/assets/apps/vibase-logo.webp",
       featureSrc: "/assets/apps/vibase-feature.webp",
       downloads: "10K+",
+      privacyUrl: "https://konselitstudio.github.io/VI-BASE-Privacy-Policy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.vibase",
       appStoreUrl: "https://apps.apple.com/us/app/vi-base/id6793246050",
     },
@@ -110,6 +112,7 @@ export const enContent: SiteContent = {
       logoSrc: "/assets/apps/ffbase-logo.webp",
       featureSrc: "/assets/apps/ffbase-feature.webp",
       downloads: "1K+",
+      privacyUrl: "https://konselitstudio.github.io/ff-base-legal/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.ffbase",
       appStoreUrl: "https://apps.apple.com/us/app/ff-base-guide-for-free-fire/id6802702722",
     },
@@ -121,6 +124,7 @@ export const enContent: SiteContent = {
       logoSrc: "/assets/apps/mcmods-logo.webp",
       featureSrc: "/assets/apps/mcmods-feature.webp",
       downloads: "1K+",
+      privacyUrl: "https://konselitstudio.github.io/mcmods-privacy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.mcmods",
     },
     {
@@ -131,6 +135,7 @@ export const enContent: SiteContent = {
       logoSrc: "/assets/apps/fliparrow-logo.webp",
       featureSrc: "/assets/apps/fliparrow-feature.webp",
       downloads: "New",
+      privacyUrl: "https://konselitstudio.github.io/fliparrow-privacy/",
       playStoreUrl: "https://play.google.com/store/apps/details?id=com.konselit.fliparrow",
     },
     {
@@ -193,10 +198,13 @@ export const enContent: SiteContent = {
         category: "Navisworks add-in",
         description: "Maps Primavera / TimeLiner tasks to model elements and builds level-based 4D simulations.",
         logoSrc: "/assets/apps/4d-automapper-logo.webp",
+        href: "https://konselitstudio.github.io/4d-automapper-privacy/",
+        linkLabel: "Privacy",
       },
       {
         title: "Formwork Grid",
         category: "Revit add-in · coming soon",
+        logoSrc: "/assets/apps/formworkgrid-logo.png",
         description: "A free add-in that measures the formwork area of cast-in-place concrete by level, element and type.",
       },
       {
@@ -275,6 +283,8 @@ export const enContent: SiteContent = {
       "If you have an idea, a product you want to develop, or a project we can shape together, you can reach out to us.",
     links: [
       { label: "Mail", href: "mailto:hello@konselit.com" },
+      { label: "Google Play", href: "https://play.google.com/store/apps/dev?id=7127955770522139712" },
+      { label: "App Store", href: "https://apps.apple.com/us/developer/ahmet-enes-gumus/id1777687976" },
       { label: "GitHub", href: "https://github.com/KonselitStudio" },
     ],
   },

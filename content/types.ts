@@ -56,6 +56,7 @@ export type SiteContent = {
     label: string;
     title: string;
     description: string;
+    privacyLabel: string;
   };
   projects: Array<{
     title: string;
@@ -66,6 +67,7 @@ export type SiteContent = {
     logoSrc?: string;
     featureSrc?: string;
     downloads?: string;
+    privacyUrl?: string;
     playStoreUrl?: string;
     appStoreUrl?: string;
   }>;

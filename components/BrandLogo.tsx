@@ -6,9 +6,10 @@ export function BrandLogo() {
     <Image
       src={brandLogoSrc}
       alt="Konselit"
-      className="h-10 w-auto transition duration-300 hover:scale-[1.02]"
-      width={220}
-      height={56}
+      className="h-11 w-auto transition duration-300 hover:scale-[1.02]"
+      width={440}
+      height={156}
+      priority
     />
   );
 }

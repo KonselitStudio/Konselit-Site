@@ -21,6 +21,7 @@ const config: Config = {
         accent: "var(--accent)",
         "accent-strong": "var(--accent-strong)",
         "accent-soft": "var(--accent-soft)",
+        "accent-ink": "var(--accent-ink)",
         "accent-fg": "var(--accent-foreground)",
         "section-alt": "var(--section-alt)",
         header: "var(--header-bg)",

@@ -8,87 +8,50 @@ export function HeroSection() {
   const { hero } = content;
 
   return (
-    <section id="anasayfa" className="relative isolate overflow-hidden pt-32 sm:pt-36 lg:min-h-screen lg:pt-40">
+    <section id="anasayfa" className="relative isolate overflow-hidden pt-32 sm:pt-36 lg:pt-44">
       <div className="hero-glow absolute inset-0 -z-10" />
-      <div className="absolute inset-x-0 top-0 -z-10 h-[42rem] bg-grid-soft bg-[length:42px_42px] opacity-[0.18] [mask-image:linear-gradient(to_bottom,black,transparent)]" />
+      <div className="absolute inset-x-0 top-0 -z-10 h-[42rem] bg-grid-soft bg-[length:42px_42px] opacity-[0.16] [mask-image:linear-gradient(to_bottom,black,transparent)]" />
 
-      <div className="section-shell grid items-center gap-14 pb-20 lg:grid-cols-[1.02fr_0.98fr] lg:pb-28">
-        <div className="fade-up max-w-4xl">
-          <p className="mb-6 inline-flex rounded-full border border-border-strong bg-accent-soft px-4 py-2 text-sm font-bold uppercase tracking-[0.18em] text-accent">
-            {hero.eyebrow}
-          </p>
-          <h1 className="max-w-5xl text-5xl font-black leading-[0.96] text-foreground sm:text-6xl lg:text-7xl xl:text-[5.7rem]">
-            {hero.title}
-          </h1>
-          <p className="mt-7 max-w-2xl text-lg leading-8 text-muted sm:text-xl">{hero.description}</p>
+      <div className="section-shell grid items-center gap-14 pb-20 lg:grid-cols-[1.05fr_0.95fr] lg:pb-32">
+        <div className="fade-up max-w-3xl">
+          <h1 className="text-5xl font-black leading-[0.98] text-foreground sm:text-6xl lg:text-7xl">{hero.title}</h1>
+          <p className="mt-7 max-w-xl text-lg leading-8 text-muted sm:text-xl">{hero.description}</p>
 
-          <div className="mt-10 flex flex-col gap-4 sm:flex-row">
+          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
             <a
               href={hero.primaryButton.href}
-              className="inline-flex h-14 items-center justify-center rounded-full bg-accent px-7 text-sm font-black uppercase tracking-[0.12em] text-accent-fg shadow-glow transition duration-300 hover:-translate-y-0.5 hover:bg-accent-strong"
+              className="inline-flex h-14 items-center justify-center rounded-full bg-accent px-7 text-base font-bold text-accent-fg shadow-glow transition duration-300 hover:-translate-y-0.5 hover:bg-accent-strong"
             >
               {hero.primaryButton.label}
             </a>
             <a
               href={hero.secondaryButton.href}
-              className="inline-flex h-14 items-center justify-center rounded-full border border-border bg-surface px-7 text-sm font-black uppercase tracking-[0.12em] text-foreground transition duration-300 hover:-translate-y-0.5 hover:border-border-strong hover:text-accent"
+              className="inline-flex h-14 items-center justify-center rounded-full border border-border bg-surface px-7 text-base font-bold text-foreground backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-border-strong"
             >
               {hero.secondaryButton.label}
             </a>
           </div>
         </div>
 
-        <div className="fade-up relative min-h-[30rem] lg:min-h-[42rem]" style={{ animationDelay: "120ms" }}>
-          <div className="absolute inset-4 rounded-[2rem] bg-radial-accent blur-3xl" />
-          <div className="surface-border relative h-full min-h-[30rem] overflow-hidden rounded-[2rem] p-5 shadow-card-hover lg:min-h-[42rem]">
-            <div className="absolute inset-0 bg-grid-soft bg-[length:34px_34px] opacity-[0.18]" />
-            <div className="absolute right-0 top-0 h-52 w-52 rounded-full bg-accent-soft blur-3xl" />
-            <div className="absolute bottom-0 left-0 h-64 w-64 rounded-full bg-[var(--soft-glow)] blur-3xl" />
-
-            <div className="relative flex h-full flex-col justify-between gap-8">
-              <div className="flex items-center justify-between gap-4">
-                <div>
-                  <p className="text-sm font-bold uppercase tracking-[0.2em] text-accent">{hero.visual.eyebrow}</p>
-                  <h2 className="mt-2 text-3xl font-black text-foreground">{hero.visual.title}</h2>
+        <div className="fade-up relative" style={{ animationDelay: "120ms" }}>
+          <div className="absolute -inset-6 rounded-[3rem] bg-radial-accent blur-3xl" />
+          <div className="glass relative rounded-[2rem] p-6 sm:p-8">
+            <div className="grid grid-cols-4 gap-3 sm:gap-5">
+              {hero.visual.apps.map((app, index) => (
+                <div key={app.name} className="fade-up text-center" style={{ animationDelay: `${200 + index * 60}ms` }}>
+                  <Image
+                    src={app.logoSrc}
+                    alt={app.name}
+                    width={128}
+                    height={128}
+                    priority
+                    className="aspect-square w-full rounded-[22%] object-cover shadow-card ring-1 ring-border"
+                  />
+                  <p className="mt-2 truncate text-xs text-muted sm:text-sm">{app.name}</p>
                 </div>
-                <div className="hidden shrink-0 gap-2 whitespace-nowrap text-xs font-black text-accent-fg sm:flex">
-                  <span className="rounded-full bg-accent px-3 py-1">Google Play</span>
-                  <span className="rounded-full bg-accent px-3 py-1">App Store</span>
-                </div>
-              </div>
-
-              <div className="grid grid-cols-4 gap-3 sm:gap-4">
-                {hero.visual.apps.map((app, index) => (
-                  <div key={app.name} className="fade-up text-center" style={{ animationDelay: `${200 + index * 70}ms` }}>
-                    <Image
-                      src={app.logoSrc}
-                      alt={app.name}
-                      width={128}
-                      height={128}
-                      priority
-                      className="aspect-square w-full rounded-[22%] border border-border object-cover shadow-card"
-                    />
-                    <p className="mt-2 truncate text-xs font-semibold text-muted sm:text-sm">{app.name}</p>
-                  </div>
-                ))}
-              </div>
-
-              <div className="grid grid-cols-2 gap-3">
-                {hero.visual.stats.map((stat) => (
-                  <div
-                    key={stat.label}
-                    className={`rounded-2xl border p-5 ${
-                      stat.accent ? "border-border-strong bg-accent-soft" : "border-border bg-surface"
-                    }`}
-                  >
-                    <p className={`text-4xl font-black ${stat.accent ? "text-accent" : "text-foreground"}`}>
-                      {stat.value}
-                    </p>
-                    <p className={`mt-2 text-sm ${stat.accent ? "text-muted-strong" : "text-muted"}`}>{stat.label}</p>
-                  </div>
-                ))}
-              </div>
+              ))}
             </div>
+            <p className="mt-7 border-t border-border pt-5 text-sm font-semibold text-muted-strong">{hero.visual.caption}</p>
           </div>
         </div>
       </div>

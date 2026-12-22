@@ -7,13 +7,9 @@ export function AboutSection() {
   const { about } = content;
 
   return (
-    <section id="hakkimizda" className="section-padding relative overflow-hidden">
-      <div className="section-shell grid gap-12 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
-        <div className="max-w-2xl">
-          <p className="section-label">{about.label}</p>
-          <h2 className="section-title mt-4">{about.title}</h2>
-        </div>
-
+    <section id="hakkimizda" className="section-padding relative">
+      <div className="section-shell grid gap-12 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
+        <h2 className="section-title">{about.title}</h2>
         <div className="space-y-5 text-lg leading-8 text-muted">
           {about.paragraphs.map((paragraph) => (
             <p key={paragraph}>{paragraph}</p>
@@ -21,17 +17,42 @@ export function AboutSection() {
         </div>
       </div>
 
-      <div className="section-shell mt-12 grid gap-4 md:grid-cols-3">
-        {about.features.map((card) => (
-          <article
-            key={card.title}
-            className="surface-border group rounded-[1.35rem] p-7 transition duration-300 hover:-translate-y-1 hover:border-border-strong hover:bg-surface-strong hover:shadow-card-hover"
-          >
-            <div className="mb-8 h-1.5 w-14 rounded-full bg-accent transition duration-300 group-hover:w-20" />
-            <h3 className="text-2xl font-black text-foreground">{card.title}</h3>
-            <p className="mt-4 leading-7 text-muted">{card.description}</p>
-          </article>
-        ))}
+      <div className="section-shell mt-14">
+        <div className="grid gap-px overflow-hidden rounded-[1.5rem] border border-border bg-border sm:grid-cols-3">
+          {about.stats.map((stat) => (
+            <div key={stat.label} className="bg-background p-7">
+              <p className="text-5xl font-black text-foreground">{stat.value}</p>
+              <p className="mt-2 text-muted">{stat.label}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="section-shell mt-14">
+        <h3 className="text-lg font-bold text-foreground">{about.foundersTitle}</h3>
+        <div className="mt-5 grid gap-4 md:grid-cols-2">
+          {about.founders.map((person) => (
+            <article
+              key={person.name}
+              className="surface-border flex flex-wrap items-center justify-between gap-4 rounded-[1.25rem] p-6"
+            >
+              <div>
+                <p className="text-2xl font-black text-foreground">{person.name}</p>
+                <p className="mt-1 text-muted">{person.role}</p>
+              </div>
+              {person.linkedinUrl ? (
+                <a
+                  href={person.linkedinUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex h-11 items-center justify-center rounded-full border border-border bg-surface px-5 text-sm font-bold text-foreground transition hover:-translate-y-0.5 hover:border-border-strong"
+                >
+                  LinkedIn
+                </a>
+              ) : null}
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   );

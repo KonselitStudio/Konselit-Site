@@ -16,12 +16,12 @@ export function Footer() {
 
           <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm font-semibold text-muted">
             {content.header.nav.map((item) => (
-              <a key={item.href} href={item.href} className="transition hover:text-accent">
+              <a key={item.href} href={item.href} className="transition hover:text-accent-ink">
                 {item.label}
               </a>
             ))}
-            {content.contact.links.slice(1).map((item) => (
-              <a key={item.label} href={item.href} className="transition hover:text-accent">
+            {content.contact.links.map((item) => (
+              <a key={item.label} href={item.href} className="transition hover:text-accent-ink">
                 {item.label}
               </a>
             ))}

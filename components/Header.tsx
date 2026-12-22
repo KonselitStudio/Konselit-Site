@@ -36,7 +36,7 @@ export function Header() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-semibold text-muted transition-colors duration-200 hover:text-accent"
+                className="text-sm font-semibold text-muted transition-colors duration-200 hover:text-accent-ink"
               >
                 {item.label}
               </a>
@@ -54,7 +54,7 @@ export function Header() {
             aria-label={content.header.menuLabel}
             aria-expanded={isOpen}
             onClick={() => setIsOpen((value) => !value)}
-            className="grid size-11 place-items-center rounded-full border border-border bg-surface text-foreground shadow-card transition hover:border-border-strong hover:text-accent"
+            className="grid size-11 place-items-center rounded-full border border-border bg-surface text-foreground shadow-card transition hover:border-border-strong hover:text-accent-ink"
           >
             <span className="flex w-5 flex-col gap-1.5">
               <span className={`h-0.5 rounded-full bg-current transition ${isOpen ? "translate-y-2 rotate-45" : ""}`} />
@@ -76,7 +76,7 @@ export function Header() {
               key={item.href}
               href={item.href}
               onClick={() => setIsOpen(false)}
-              className="border-b border-border py-4 text-base font-semibold text-muted-strong transition hover:text-accent last:border-b-0"
+              className="border-b border-border py-4 text-base font-semibold text-muted-strong transition hover:text-accent-ink last:border-b-0"
             >
               {item.label}
             </a>

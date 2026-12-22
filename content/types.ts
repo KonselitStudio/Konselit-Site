@@ -6,7 +6,6 @@ export type NavItem = {
 };
 
 export type ProjectTone = "gold" | "sand" | "warm" | "red" | "technical";
-export type ProjectLayout = "large" | "small" | "standard";
 
 export type SiteContent = {
   locale: Locale;
@@ -24,46 +23,29 @@ export type SiteContent = {
     darkLabel: string;
   };
   hero: {
-    eyebrow: string;
     title: string;
     description: string;
     primaryButton: NavItem;
     secondaryButton: NavItem;
     visual: {
-      eyebrow: string;
-      title: string;
       apps: Array<{
         name: string;
         logoSrc: string;
       }>;
-      stats: Array<{
-        value: string;
-        label: string;
-        accent?: boolean;
-      }>;
+      caption: string;
     };
   };
-  about: {
-    label: string;
-    title: string;
-    paragraphs: string[];
-    features: Array<{
-      title: string;
-      description: string;
-    }>;
-  };
   projectsSection: {
-    label: string;
     title: string;
     description: string;
     privacyLabel: string;
+    downloadsLabel: string;
   };
   projects: Array<{
     title: string;
     category: string;
     description: string;
     tone: ProjectTone;
-    layout?: ProjectLayout;
     logoSrc?: string;
     featureSrc?: string;
     downloads?: string;
@@ -79,10 +61,24 @@ export type SiteContent = {
       logoSrc?: string;
     }>;
   };
+  about: {
+    title: string;
+    paragraphs: string[];
+    stats: Array<{
+      value: string;
+      label: string;
+    }>;
+    foundersTitle: string;
+    founders: Array<{
+      name: string;
+      role: string;
+      linkedinUrl?: string;
+    }>;
+  };
   engineering: {
-    label: string;
     title: string;
     description: string;
+    storeLink: NavItem;
     items: Array<{
       title: string;
       category: string;
@@ -90,31 +86,11 @@ export type SiteContent = {
       logoSrc?: string;
       links?: NavItem[];
     }>;
-    storeLink: NavItem;
-  };
-  process: {
-    label: string;
-    title: string;
-    description: string;
-    steps: Array<{
-      step: string;
-      title: string;
-      description: string;
-    }>;
-  };
-  founders: {
-    label: string;
-    title: string;
-    people: Array<{
-      name: string;
-      role: string;
-      linkedinUrl?: string;
-    }>;
   };
   contact: {
-    label: string;
     title: string;
     description: string;
+    email: NavItem;
     links: NavItem[];
   };
   footer: {
